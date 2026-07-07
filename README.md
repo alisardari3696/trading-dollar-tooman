@@ -90,3 +90,6 @@ This is for educational and research purposes only. Trading leveraged products c
 ## License
 
 MIT
+
+![Screenshot](./backtest_result.png)
+![Screenshot](./grid_heatmap.png)
