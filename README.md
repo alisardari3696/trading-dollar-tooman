@@ -1,4 +1,5 @@
 # Nobitex USDT/IRR RSI Strategy Backtest
+# this strategy backtest lack too many critical things that in the time of doing this project i wasnt aware of . first if you use such an idea you probably lose money, second its kinda suffering from the overfiting problem yet as a starting project this lead me to undrestand too many other thing. thank you for your attention 
 
 Grid search backtest for leveraged trading on [Nobitex](https://nobitex.ir) — Iran's largest cryptocurrency exchange.
 
